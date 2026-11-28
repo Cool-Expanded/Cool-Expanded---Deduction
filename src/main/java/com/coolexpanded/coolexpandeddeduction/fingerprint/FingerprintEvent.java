@@ -216,7 +216,7 @@ public class FingerprintEvent {
         fingerprintPaper.set(
                 DataComponents.LORE,
                 new ItemLore(List.of(
-                        Component.literal("Отпечаток:  ")
+                        Component.literal("Ваш отпечаток:  ")
                                 .withStyle(ChatFormatting.GRAY)
                                 .withStyle(style -> style.withItalic(false)),
                         Component.literal(fingerprintId)

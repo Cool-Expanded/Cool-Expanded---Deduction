@@ -104,7 +104,30 @@ public class FingerprintLeaveData extends SavedData {
         blockTraces.values().removeIf(List::isEmpty);
         playerTraces.values().removeIf(List::isEmpty);
     }
+    /** Removes one specific trace from a block. Returns true if it was removed. */
+    public boolean removeBlockTrace(Level level, BlockPos pos, Trace trace) {
+        String key = blockKey(level, pos);
+        List<Trace> list = blockTraces.get(key);
+        if (list == null) {
+            return false;
+        }
 
+        boolean removed = list.remove(trace); // Trace is a record, so equals() compares all fields
+        if (list.isEmpty()) {
+            blockTraces.remove(key);
+        }
+        if (removed) {
+            setDirty();
+        }
+        return removed;
+    }
+
+    /** Removes every trace from a block. */
+    public void clearBlockTraces(Level level, BlockPos pos) {
+        if (blockTraces.remove(blockKey(level, pos)) != null) {
+            setDirty();
+        }
+    }
 
     @Override
     public CompoundTag save(CompoundTag tag, HolderLookup.Provider registries) {
