@@ -14,7 +14,7 @@ import java.util.UUID;
 
 public class FingerprintData extends SavedData {
 
-    private static final String CHARACTERS = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
+    private static final String CHARACTERS = "GHTVQM";
     private static final Random RANDOM = new Random();
 
     private final Map<UUID, String> fingerprints = new HashMap<>();

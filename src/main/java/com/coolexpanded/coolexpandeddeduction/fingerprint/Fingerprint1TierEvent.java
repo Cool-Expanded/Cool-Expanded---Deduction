@@ -38,9 +38,9 @@ import java.util.Random;
 import java.util.UUID;
 
 @EventBusSubscriber(modid = CEDeduction.MODID)
-public class FingerprintInkEvent {
+public class Fingerprint1TierEvent {
 
-    private static final int INTEGRITY_PERCENT = 20;
+    private static final int INTEGRITY_PERCENT = 10;
 
     private static final long PROCESSED_LIFETIME_TICKS = 20L * 60L * 5L;
 
@@ -147,9 +147,6 @@ public class FingerprintInkEvent {
             paper.shrink(1);
         }
 
-        if (!player.getAbilities().instabuild) {
-            paper.shrink(1);
-        }
         if (!player.getInventory().add(result)) {
             player.drop(result, false);
         }

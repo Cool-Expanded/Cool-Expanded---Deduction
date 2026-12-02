@@ -40,7 +40,9 @@ public class CEDeduction {
 //    public static final DeferredItem<BlockItem> EXAMPLE_BLOCK_ITEM = ITEMS.registerSimpleBlockItem("example_block", EXAMPLE_BLOCK);
 //
 //    // Creates a new food item with the id "examplemod:example_id", nutrition 1 and saturation 2
-    public static final DeferredItem<Item> FINGERPRINT_PAPER  = ITEMS.registerSimpleItem("fingerprint_paper", new Item.Properties().stacksTo(16));
+public static final DeferredItem<Item> FINGERPRINT_PAPER  = ITEMS.registerSimpleItem("fingerprint_paper", new Item.Properties().stacksTo(1));
+public static final DeferredItem<Item> WAX_IMPRESSION  = ITEMS.registerSimpleItem("wax_impression", new Item.Properties().stacksTo(1));
+public static final DeferredItem<Item> SCULK_IMPRESSION  = ITEMS.registerSimpleItem("sculk_impression", new Item.Properties().stacksTo(1));
 //
 //    // Creates a creative tab with the id "examplemod:example_tab" for the example item, that is placed after the combat tab
 //    public static final DeferredHolder<CreativeModeTab, CreativeModeTab> EXAMPLE_TAB = CREATIVE_MODE_TABS.register("example_tab", () -> CreativeModeTab.builder()

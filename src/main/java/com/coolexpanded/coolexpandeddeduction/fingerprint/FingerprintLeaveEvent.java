@@ -112,6 +112,7 @@ public class FingerprintLeaveEvent {
         FingerprintLeaveData.get(player.server).addBlockTrace(player.level(), pos, createTrace(player));
     }
 
+
     private static Trace createTrace(ServerPlayer player) {
         String fingerprintId = FingerprintData.get(player.server).getOrCreateId(player.getUUID());
 
